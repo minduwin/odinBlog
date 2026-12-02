@@ -11,7 +11,7 @@ A full-stack blogging platform where readers can browse stories by topic and reg
 ### Reader Home & Topic Feed
 Browse featured and published stories across topics such as Technology, Lifestyle, Business & Finance, Education & Learning, and more.
 
-![alterNative Home Page](./screenshots/main.jpg)
+![alterNative Home Page](./screenshots/main.png)
 
 ### Author Dashboard & Post Management
 Create new articles via the **Editor** button, toggle **Published** / **Draft** status, edit posts, delete posts, and track comment counts.
